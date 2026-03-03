@@ -1,0 +1,38 @@
+{
+  "homepage": "https://MrUnknown-47.github.io/Sorting-Visualizer",
+  "name": "sorting-visualizer",
+  "version": "1.0.0",
+  "description": "Sorting algorithm visualizer",
+  "main": "index.js",
+  "scripts": {
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d client/public",
+    "dev": "webpack serve --mode development --open",
+    "build": "webpack --mode production",
+    "start": "nodemon server/index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.13.5",
+    "express": "^4.18.2",
+    "gh-pages": "^6.3.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-redux": "^8.1.1",
+    "redux": "^4.2.1",
+    "redux-actions": "^3.0.3"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.24.0",
+    "@babel/preset-env": "^7.24.0",
+    "@babel/preset-react": "^7.24.0",
+    "babel-loader": "^8.4.1",
+    "css-loader": "^7.1.4",
+    "nodemon": "^3.0.2",
+    "style-loader": "^2.0.0",
+    "webpack": "^5.105.3",
+    "webpack-cli": "^4.10.0",
+    "webpack-dev-server": "^5.2.3"
+  }
+}
